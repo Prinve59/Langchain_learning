@@ -4,3 +4,6 @@ langchain_community
 langchain-groq
 langchain-google-genai
 python-dotenv
+langsmith
+langgraph
+langchain_tavily
