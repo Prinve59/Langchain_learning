@@ -7,3 +7,6 @@ python-dotenv
 langsmith
 langgraph
 langchain_tavily
+
+langchain-mcp-adapters
+mcp
